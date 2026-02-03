@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDCAT Junoon Batch 2026 | Examify</title>
+    <meta name="description" content="Join the exclusive MDCAT Junoon Batch 2026. Only 10 students. Personalized mentorship, daily lectures, and complete preparation strategy.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+        
+        /* Premium Gradient Background */
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Subtle Shine Animation for CTA */
+        @keyframes shine {
+            0% { left: -100%; }
+            20% { left: 100%; }
+            100% { left: 100%; }
+        }
+        .btn-shine {
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);
+            transform: skewX(-25deg);
+            animation: shine 6s infinite;
+        }
+
+        /* Animated Text Gradient for Heading */
+        .text-gradient {
+            background: linear-gradient(to right, #818cf8, #c084fc, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 300% auto;
+            animation: gradientMove 4s linear infinite;
+        }
+        
+        @keyframes gradientMove {
+            0% { background-position: 0% center; }
+            100% { background-position: 300% center; }
+        }
+
+        /* Custom Checkbox Styling */
+        .custom-checkbox:checked + div {
+            background-color: #f0fdf4;
+            border-color: #22c55e;
+            color: #15803d;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand -->
+                <a href="https://landing-page-theta-ecru-34.vercel.app/" target="_blank" class="flex items-center gap-2 hover:opacity-80 transition group">
+                    <div class="bg-indigo-600 text-white p-1.5 rounded-lg">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <span class="font-bold text-xl text-slate-900 tracking-tight">Examify</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+                    <a href="#pricing" class="hover:text-indigo-600 transition">Fee Structure</a>
+                    <a href="#register" class="bg-slate-900 text-white px-6 py-2.5 rounded-full hover:bg-slate-800 transition shadow-lg shadow-slate-900/20 transform hover:-translate-y-0.5">Apply Now</a>
+                </div>
+
+                <!-- Mobile Menu Icon -->
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-slate-600 hover:text-indigo-600 transition">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 absolute w-full left-0 top-16 shadow-xl">
+            <div class="flex flex-col p-4 space-y-4 font-medium text-slate-600">
+                <a href="#features" onclick="toggleMobileMenu()" class="hover:text-indigo-600 block px-2 py-2">Features</a>
+                <a href="#pricing" onclick="toggleMobileMenu()" class="hover:text-indigo-600 block px-2 py-2">Fee Structure</a>
+                <a href="#register" onclick="toggleMobileMenu()" class="bg-indigo-600 text-white px-4 py-3 rounded-lg text-center shadow-md">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white relative pt-32 pb-32 md:pb-48 overflow-hidden flex items-center min-h-[90vh]">
+        <div class="relative max-w-4xl mx-auto px-4 text-center z-10">
+            
+            <!-- Dates Badge -->
+            <div class="flex flex-col md:flex-row justify-center items-center gap-3 mb-8">
+                <div class="inline-flex items-center gap-2 bg-indigo-500/20 border border-indigo-400/30 rounded-full px-4 py-1.5 backdrop-blur-sm">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                    </span>
+                    <span class="text-indigo-100 text-xs font-bold uppercase tracking-wider">Reg Starts: 5 Feb 2026</span>
+                </div>
+                <div class="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-400/30 rounded-full px-4 py-1.5 backdrop-blur-sm">
+                    <i data-lucide="calendar-clock" class="w-3 h-3 text-amber-400"></i>
+                    <span class="text-amber-100 text-xs font-bold uppercase tracking-wider">Classes Start: 15 Feb 2026</span>
+                </div>
+            </div>
+
+            <!-- Main Heading with Effect -->
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight tracking-tight drop-shadow-2xl">
+                MDCAT <span class="text-gradient font-black">JUNOON</span> BATCH
+                <span class="block text-2xl md:text-3xl font-light text-slate-300 mt-6 italic font-serif">Passion. Discipline. Selection.</span>
+            </h1>
+
+            <!-- Exclusive Card -->
+            <div class="max-w-xl mx-auto mb-10">
+                <div class="bg-slate-900/50 border border-amber-500/30 rounded-2xl p-6 backdrop-blur-md">
+                    <div class="flex items-center justify-center gap-3 text-amber-400 mb-2">
+                        <i data-lucide="crown" class="w-5 h-5"></i>
+                        <span class="font-bold text-sm uppercase tracking-[0.2em]">Exclusive Cohort</span>
+                        <i data-lucide="crown" class="w-5 h-5"></i>
+                    </div>
+                    <p class="text-3xl md:text-5xl font-black text-white mb-2 tracking-tight">ONLY 10 STUDENTS</p>
+                    <p class="text-sm text-slate-400 uppercase tracking-widest font-medium">Quality over Quantity</p>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#register" class="bg-indigo-600 hover:bg-indigo-500 text-white text-lg font-bold px-10 py-4 rounded-xl shadow-lg shadow-indigo-600/30 transition-all transform hover:-translate-y-1 relative overflow-hidden group">
+                    <span class="relative z-10">Secure Your Seat</span>
+                    <div class="btn-shine"></div>
+                </a>
+                <a href="#features" class="bg-white/5 hover:bg-white/10 text-white text-lg font-medium px-10 py-4 rounded-xl backdrop-blur-sm border border-white/10 transition-all">
+                    View Course Plan
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-24 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Complete Preparation Ecosystem</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto text-lg">Access valid until MDCAT 2026. One-on-one mentorship included.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                        <i data-lucide="play-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Daily Recorded Lectures</h3>
+                    <p class="text-slate-600">Study at your own pace with high-quality concept-based lectures.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 text-indigo-600">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Quizzes & Flash Cards</h3>
+                    <p class="text-slate-600">Active recall tools attached to every lecture for maximum retention.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mb-6 text-amber-600">
+                        <i data-lucide="user-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">1-on-1 Mentorship</h3>
+                    <p class="text-slate-600">Direct access to mentors. We track your daily progress personally.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center mb-6 text-green-600">
+                        <i data-lucide="file-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Comprehensive Testing</h3>
+                    <p class="text-slate-600">Chapter-wise tests, Quarter tests, and Full Mocks with analysis.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-6 text-red-600">
+                        <i data-lucide="history" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Past Paper Coverage</h3>
+                    <p class="text-slate-600">Detailed dissection of previous years' papers to master the pattern.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 transition-all duration-300">
+                    <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center mb-6 text-purple-600">
+                        <i data-lucide="bar-chart-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Weakness Analysis</h3>
+                    <p class="text-slate-600">Data-driven insights to identify and fix your weak areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-24 bg-slate-900 text-white relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Investment in Your Future</h2>
+                <p class="text-slate-400">Transparent pricing. No hidden charges.</p>
+            </div>
+
+            <div class="bg-white text-slate-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                <!-- Recurring -->
+                <div class="p-10 md:p-12 flex-1 relative bg-white">
+                    <div class="absolute top-0 right-0 bg-amber-500 text-white text-xs font-bold px-4 py-2 rounded-bl-xl uppercase tracking-wider">Most Popular</div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-2">Monthly Fee</h3>
+                    <div class="flex items-baseline mb-8">
+                        <span class="text-5xl font-extrabold tracking-tight text-slate-900">Rs. 4,500</span>
+                        <span class="text-xl text-slate-500 ml-2 font-medium">/mo</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-700 font-medium">
+                        <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-600 mr-3"></i> All Access Pass</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-600 mr-3"></i> Test Series Included</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-green-600 mr-3"></i> Direct Mentor Chat</li>
+                    </ul>
+                </div>
+
+                <!-- Breakdown -->
+                <div class="bg-slate-50 p-10 md:p-12 flex-1 border-l border-slate-200">
+                    <h3 class="text-xl font-bold text-slate-800 mb-8 flex items-center gap-2">
+                        First Month Breakdown
+                    </h3>
+                    
+                    <div class="space-y-5">
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4 border-dashed">
+                            <span class="text-slate-600">Monthly Fee</span>
+                            <span class="font-bold text-slate-800">Rs. 4,500</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4 border-dashed">
+                            <div class="flex flex-col">
+                                <span class="text-slate-600">Registration Fee</span>
+                                <span class="text-xs text-indigo-600">One-time payment</span>
+                            </div>
+                            <span class="font-bold text-slate-800">Rs. 500</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-2">
+                            <span class="text-lg font-bold text-slate-900">Total First Payment</span>
+                            <span class="text-3xl font-extrabold text-indigo-600">Rs. 5,000</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-blue-50 border border-blue-100 rounded-xl p-4">
+                        <div class="flex items-start">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-blue-600 mt-0.5 mr-3 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-blue-900 text-sm">7-Day Refund Policy</h4>
+                                <p class="text-xs text-blue-700 mt-1 leading-relaxed">
+                                    Refund available on monthly fee (Rs. 4500) within 7 days. Registration fee (Rs. 500) is non-refundable.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section id="register" class="py-24 bg-slate-50 relative overflow-hidden">
+        <!-- Decorative background blobs -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+                <div class="p-8 md:p-12">
+                     <div class="flex flex-col items-center text-center mb-10">
+                        <div class="inline-flex items-center gap-2 bg-green-50 border border-green-100 px-3 py-1 rounded-full mb-4">
+                            <span class="relative flex h-2.5 w-2.5">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+                            </span>
+                            <span class="text-xs font-bold text-green-700 uppercase tracking-wide">Enrollment Status: Open</span>
+                        </div>
+                        
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-2">Secure Your Spot</h2>
+                        <div class="flex items-center gap-2 text-slate-500">
+                            <i data-lucide="calendar" class="w-4 h-4 text-indigo-500"></i>
+                            <span>Registration Starts: <span class="font-bold text-indigo-600">5 Feb 2026</span></span>
+                        </div>
+                    </div>
+
+                    <form id="enrollForm" class="space-y-8">
+                        
+                        <!-- SECTION 1: BASIC INFO -->
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="flex items-center text-lg font-bold text-slate-800 mb-4">
+                                <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mr-3 text-sm">1</span> 
+                                Basic Info
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">Full Name</label>
+                                    <input id="fullName" type="text" placeholder="e.g. Ali Khan" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all" required>
+                                </div>
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">WhatsApp Number</label>
+                                    <input id="whatsapp" type="tel" placeholder="0300 1234567" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all" required>
+                                </div>
+                                <div class="group md:col-span-2">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">Email Address (Optional)</label>
+                                    <input id="email" type="email" placeholder="ali@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 2: ACADEMIC PROFILE -->
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="flex items-center text-lg font-bold text-slate-800 mb-4">
+                                <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mr-3 text-sm">2</span> 
+                                Academic Profile
+                            </h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">Current Class / Status</label>
+                                    <select id="currentClass" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all cursor-pointer">
+                                        <option value="">Select Status</option>
+                                        <option value="Class 11">Class 11</option>
+                                        <option value="Class 12">Class 12</option>
+                                        <option value="MDCAT Repeater">MDCAT Repeater</option>
+                                        <option value="Gap Year Student">Gap Year Student</option>
+                                    </select>
+                                </div>
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">College / Board</label>
+                                    <input id="college" type="text" placeholder="e.g. Federal Board" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all">
+                                </div>
+                                <div class="group md:col-span-2">
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">MDCAT Attempt Year</label>
+                                    <select id="mdcatYear" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all cursor-pointer">
+                                        <option value="2026">2026</option>
+                                        <option value="2027">2027</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 3: PREPARATION INSIGHT -->
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="flex items-center text-lg font-bold text-slate-800 mb-4">
+                                <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mr-3 text-sm">3</span> 
+                                Preparation Insight
+                            </h3>
+                            <div class="space-y-5">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-2 ml-1">Have you prepared for MDCAT before?</label>
+                                    <div class="flex gap-4">
+                                        <label class="flex items-center gap-2 cursor-pointer bg-white px-4 py-2 rounded-lg border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="radio" name="prepBefore" value="Yes" class="accent-indigo-600">
+                                            <span>Yes</span>
+                                        </label>
+                                        <label class="flex items-center gap-2 cursor-pointer bg-white px-4 py-2 rounded-lg border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="radio" name="prepBefore" value="No" class="accent-indigo-600" checked>
+                                            <span>No</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">Current Preparation Level</label>
+                                    <select id="prepLevel" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all cursor-pointer">
+                                        <option value="Just starting">Just starting</option>
+                                        <option value="Basic concepts done">Basic concepts done</option>
+                                        <option value="In progress">In progress</option>
+                                        <option value="Revision phase">Revision phase</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-2 ml-1">Biggest Difficulty Right Now <span class="text-xs font-normal text-slate-400">(Select all that apply)</span></label>
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="Concept understanding">
+                                            <span class="text-sm text-slate-700">Concept understanding</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="MCQs practice">
+                                            <span class="text-sm text-slate-700">MCQs practice</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="Time management">
+                                            <span class="text-sm text-slate-700">Time management</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="Consistency">
+                                            <span class="text-sm text-slate-700">Consistency</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="Test anxiety">
+                                            <span class="text-sm text-slate-700">Test anxiety</span>
+                                        </label>
+                                        <label class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="checkbox" class="difficulty-check custom-checkbox w-5 h-5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" value="Dont know where to start">
+                                            <span class="text-sm text-slate-700">Don't know where to start</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 4: COMMITMENT -->
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="flex items-center text-lg font-bold text-slate-800 mb-4">
+                                <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mr-3 text-sm">4</span> 
+                                Commitment & Seriousness
+                            </h3>
+                            <div class="space-y-5">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">How many hours can you study daily?</label>
+                                    <select id="studyHours" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all cursor-pointer">
+                                        <option value="1-2 hours">1–2 hours</option>
+                                        <option value="3-4 hours">3–4 hours</option>
+                                        <option value="5+ hours">5+ hours</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">Why do you want to join JUNOON BATCH? <span class="text-xs font-normal text-slate-400">(Optional)</span></label>
+                                    <textarea id="whyJoin" placeholder="I want focused mentorship & discipline..." class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all h-20 resize-none"></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 5: FINAL CONFIRMATION -->
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <h3 class="flex items-center text-lg font-bold text-slate-800 mb-4">
+                                <span class="w-8 h-8 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mr-3 text-sm">5</span> 
+                                Final Confirmation
+                            </h3>
+                            <div class="space-y-5">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-2 ml-1">Are you willing to commit to a disciplined daily routine?</label>
+                                    <div class="flex gap-4">
+                                        <label class="flex items-center gap-2 cursor-pointer bg-white px-4 py-2 rounded-lg border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="radio" name="commitment" value="Yes" class="accent-indigo-600" checked>
+                                            <span>Yes</span>
+                                        </label>
+                                        <label class="flex items-center gap-2 cursor-pointer bg-white px-4 py-2 rounded-lg border border-slate-200 hover:border-indigo-400 transition">
+                                            <input type="radio" name="commitment" value="I will try" class="accent-indigo-600">
+                                            <span>I will try</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1.5 ml-1">How did you hear about Examify?</label>
+                                    <select id="source" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all cursor-pointer">
+                                        <option value="Instagram">Instagram</option>
+                                        <option value="Friend / Senior">Friend / Senior</option>
+                                        <option value="WhatsApp">WhatsApp</option>
+                                        <option value="YouTube">YouTube</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Button -->
+                        <div class="pt-4">
+                            <button id="submitBtn" onclick="handleWhatsAppRedirect(event)" class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-4 rounded-xl shadow-lg shadow-green-500/20 transition-all transform hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center relative overflow-hidden group">
+                                <span class="flex items-center gap-2 relative z-10 text-lg">
+                                    <i data-lucide="rocket" class="w-6 h-6"></i>
+                                    Apply for JUNOON BATCH
+                                </span>
+                                <!-- Shine effect -->
+                                <div class="btn-shine"></div>
+                            </button>
+                            <p class="text-xs text-center text-slate-400 mt-3">
+                                <i data-lucide="lock" class="w-3 h-3 inline mr-1"></i>
+                                Clicking above will open WhatsApp to start your journey.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-8">
+                <a href="https://landing-page-theta-ecru-34.vercel.app/" target="_blank" class="flex items-center gap-2 hover:text-white transition group">
+                    <i data-lucide="graduation-cap" class="w-8 h-8 text-indigo-500 group-hover:text-indigo-400 transition"></i>
+                    <span class="font-bold text-white text-2xl tracking-tight">Examify</span>
+                </a>
+                
+                <div class="flex gap-4 items-center">
+                    <a href="https://www.instagram.com/examify_pk?igsh=MWRueWRzZWcyZjRrcQ==" target="_blank" class="bg-slate-900 p-3 rounded-full hover:bg-pink-600 hover:text-white transition group" aria-label="Instagram">
+                        <i data-lucide="instagram" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                    <a href="https://chat.whatsapp.com/DihPsmVszoV46vg3ql7JYY?mode=gi_t" target="_blank" class="flex items-center gap-2 bg-slate-900 px-5 py-3 rounded-full border border-slate-800 hover:border-green-500 hover:bg-green-600/10 hover:text-green-500 transition group">
+                        <i data-lucide="users" class="w-5 h-5"></i>
+                        <span class="text-sm font-semibold">Join Community</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-900 pt-8 flex flex-col md:flex-row justify-between items-center text-sm gap-4">
+                <p>&copy; 2026 Examify Education. All rights reserved.</p>
+                <p class="text-slate-600">Designed for Future Doctors.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic Script -->
+    <script>
+        lucide.createIcons();
+        
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function handleWhatsAppRedirect(event) {
+            event.preventDefault();
+            
+            // Basic Validation
+            const nameInput = document.getElementById('fullName');
+            const whatsappInput = document.getElementById('whatsapp');
+            const btn = document.getElementById('submitBtn');
+            const originalContent = btn.innerHTML;
+
+            if (!nameInput.value.trim() || !whatsappInput.value.trim()) {
+                if(!nameInput.value.trim()) nameInput.classList.add('ring-2', 'ring-red-500');
+                if(!whatsappInput.value.trim()) whatsappInput.classList.add('ring-2', 'ring-red-500');
+                
+                // Shake effect logic could go here, for now just focus
+                nameInput.focus();
+                return;
+            }
+            
+            // Clear errors
+            nameInput.classList.remove('ring-2', 'ring-red-500');
+            whatsappInput.classList.remove('ring-2', 'ring-red-500');
+
+            // Button Loading State
+            btn.disabled = true;
+            btn.classList.remove('bg-[#25D366]', 'hover:bg-[#20bd5a]', 'hover:scale-[1.01]');
+            btn.classList.add('bg-slate-800', 'cursor-wait');
+            btn.innerHTML = `<i data-lucide="loader-2" class="w-5 h-5 animate-spin mr-2"></i>Processing...`;
+            lucide.createIcons();
+
+            // --- COLLECT DATA ---
+            const name = nameInput.value.trim();
+            const whatsapp = whatsappInput.value.trim();
+            const email = document.getElementById('email').value.trim() || "Not Provided";
+            
+            const currentClass = document.getElementById('currentClass').value || "Not Selected";
+            const college = document.getElementById('college').value.trim() || "Not Provided";
+            const mdcatYear = document.getElementById('mdcatYear').value;
+            
+            const prepBefore = document.querySelector('input[name="prepBefore"]:checked')?.value || "No";
+            const prepLevel = document.getElementById('prepLevel').value;
+            
+            // Collect Checkboxes
+            const difficulties = [];
+            document.querySelectorAll('.difficulty-check:checked').forEach((checkbox) => {
+                difficulties.push(checkbox.value);
+            });
+            const difficultiesStr = difficulties.length > 0 ? difficulties.join(", ") : "None Selected";
+
+            const studyHours = document.getElementById('studyHours').value;
+            const whyJoin = document.getElementById('whyJoin').value.trim() || "Not Provided";
+            
+            const commitment = document.querySelector('input[name="commitment"]:checked')?.value || "Yes";
+            const source = document.getElementById('source').value;
+
+            // --- CONSTRUCT MESSAGE ---
+            const phoneNumber = "923108447871"; 
+            
+            let message = `*🎯 NEW JUNOON BATCH APPLICATION* \n\n`;
+            
+            message += `*👤 BASIC INFO*\n`;
+            message += `Name: ${name}\n`;
+            message += `WhatsApp: ${whatsapp}\n`;
+            message += `Email: ${email}\n\n`;
+            
+            message += `*🎓 ACADEMIC PROFILE*\n`;
+            message += `Status: ${currentClass}\n`;
+            message += `College: ${college}\n`;
+            message += `Target Year: ${mdcatYear}\n\n`;
+            
+            message += `*🧠 PREP INSIGHT*\n`;
+            message += `Prepared Before: ${prepBefore}\n`;
+            message += `Current Level: ${prepLevel}\n`;
+            message += `Difficulties: ${difficultiesStr}\n\n`;
+            
+            message += `*🔥 COMMITMENT*\n`;
+            message += `Study Hours: ${studyHours}\n`;
+            message += `Why Join: ${whyJoin}\n\n`;
+            
+            message += `*💰 CONFIRMATION*\n`;
+            message += `Commitment: ${commitment}\n`;
+            message += `Source: ${source}\n`;
+            
+            message += `\n_Please verify my details and share payment info._`;
+            
+            // Redirect
+            setTimeout(() => {
+                window.location.href = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+                // Reset Button
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.disabled = false;
+                    btn.classList.add('bg-[#25D366]', 'hover:bg-[#20bd5a]', 'hover:scale-[1.01]');
+                    btn.classList.remove('bg-slate-800', 'cursor-wait');
+                    lucide.createIcons();
+                }, 2000);
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
